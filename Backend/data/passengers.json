@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Adrienne Daniel",
+    "ticketNumber": "AI2025001",
+    "airline": "Air India",
+    "downloadStatus": "Pending",
+    "parseStatus": "Pending"
+  },
+  {
+    "id": 2,
+    "name": "Rocky Orn",
+    "ticketNumber": "AI2025003",
+    "airline": "Air India",
+    "downloadStatus": "Pending",
+    "parseStatus": "Pending"
+  },
+  {
+    "id": 3,
+    "name": "Sharadha",
+    "ticketNumber": "AI2025004",
+    "airline": "IndiGo Airlines Ltd",
+    "downloadStatus": "Pending",
+    "parseStatus": "Pending"
+  },
+  {
+    "id": 4,
+    "name": "BlueLeaf Travels Inc.",
+    "ticketNumber": "AI2025002",
+    "airline": "GoWorld Bank",
+    "downloadStatus": "Pending",
+    "parseStatus": "Pending"
+  }
+]
